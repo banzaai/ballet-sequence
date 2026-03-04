@@ -1,0 +1,16 @@
+# Ignore embedding artifacts and FAISS index
+# Embeddings cache directories
+embeddings_cache/
+.embeddings_cache/
+
+# Binary numpy embeddings and metadata
+*.npy
+ids.json
+meta.json
+
+# FAISS index files
+faiss.index
+**/faiss.index
+
+# Ignore local embedding cache contents
+embeddings_cache/*

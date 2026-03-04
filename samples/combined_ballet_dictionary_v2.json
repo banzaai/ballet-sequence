@@ -1,0 +1,1117 @@
+{
+    "á terre": {
+        "definition": "Definition: on the ground/floor. Description: on the ground/floor",
+        "group": [
+            "position_in_space"
+        ]
+    },
+    "adage": {
+        "definition": "Definition: slow, soft, sustained, and controlled movement. Description: slow, soft, sustained, and controlled movement",
+        "group": [
+            "movement_quality",
+            "movement"
+        ]
+    },
+    "arabesque": {
+        "definition": "Definition: a position on one leg with the other behind either á terre, or en l’air (up to 90 degrees) \none of the basic poses in ballet, arabesque takes its name from a form of moorish ornament. Description: a position on one leg with the other behind either á terre, or en l’air (up to 90 degrees) \none of the basic poses in ballet, arabesque takes its name from a form of moorish ornament. in ballet it is a position of the body, in profile, supported on one leg, which can be straight or demi-plié, with the other leg extended behind and at right angles to it, and the arms held in various harmonious positions creating the longest possible line from the fingertips to the toes. the shoulders must be held square to the line of direction. the forms of arabesque are varied to infinity. the cecchetti method uses five principal arabesques; the russian school (vaganova), four; and the french school, two. arabesques are generally used to conclude a phrase of steps, both in the slow movements of adagio and the brisk, gay movements of allégro.",
+        "group": [
+            "position",
+            "position_in_space",
+            "direction",
+            "preparation",
+            "movement_quality",
+            "partnering",
+            "movement",
+            "modifier"
+        ]
+    },
+    "assemblé": {
+        "definition": "Definition: to assemble, to join. Description: to assemble, to join",
+        "group": [
+            "jump"
+        ]
+    },
+    "attitude": {
+        "definition": "Definition: a position standing on one leg with the other bent at an angle behind, en l’air \na particular pose in dancing derived by carlo blasis from the statue of mercury by giovanni da bologna. Description: a position standing on one leg with the other bent at an angle behind, en l’air \na particular pose in dancing derived by carlo blasis from the statue of mercury by giovanni da bologna. it is a position on one leg with the other lifted in back, the knee bent at an angle of 90 degrees and well turned out so that the knee is higher than the foot. the supporting foot may be à terre, sur la pointe or sur la demi-pointe. the arm on the side of the raised leg is held over the head in a curved position while the other arm is extended to the side. there are a number of attitudes according to the position of the body in relation to the audience:for example, attitude croisée, attitude effacée, attitude de face.",
+        "group": [
+            "turn",
+            "position",
+            "position_in_space",
+            "direction",
+            "partnering",
+            "orientation",
+            "modifier"
+        ]
+    },
+    "ballonné": {
+        "definition": "Definition: to bounce (with a closing action of the working leg). Description: to bounce (with a closing action of the working leg)",
+        "group": [
+            "movement"
+        ]
+    },
+    "battement": {
+        "definition": "Definition: to beat (a movement with a closing action). Description: to beat (a movement with a closing action)",
+        "group": [
+            "movement"
+        ]
+    },
+    "chaseé": {
+        "definition": "Definition: to slide. Description: to slide",
+        "group": [
+            "linking"
+        ]
+    },
+    "coupé": {
+        "definition": "Definition: to cut. Description: to cut",
+        "group": []
+    },
+    "croisé": {
+        "definition": "Definition: crossed to the audience (front). Description: crossed to the audience (front)",
+        "group": [
+            "orientation"
+        ]
+    },
+    "de coté": {
+        "definition": "Definition: to the side. Description: to the side",
+        "group": [
+            "direction"
+        ]
+    },
+    "demi": {
+        "definition": "Definition: half. Description: half",
+        "group": []
+    },
+    "demi-detourné": {
+        "definition": "Definition: detourné - half turn (towards the back foot). Description: detourné - half turn (towards the back foot)",
+        "group": [
+            "turn"
+        ]
+    },
+    "derriére": {
+        "definition": "Definition: to the back. Description: to the back",
+        "group": []
+    },
+    "devant": {
+        "definition": "Definition: to the front. Description: to the front",
+        "group": [
+            "orientation"
+        ]
+    },
+    "developpé": {
+        "definition": "Definition: to develop or to unfold. Description: to develop or to unfold",
+        "group": []
+    },
+    "echappé": {
+        "definition": "Definition: to escape (a jump or relevé from 1st, 3rd or 5th to 2nd or 4th and returning). Description: to escape (a jump or relevé from 1st, 3rd or 5th to 2nd or 4th and returning)",
+        "group": [
+            "jump",
+            "turn",
+            "preparation"
+        ]
+    },
+    "en arriére": {
+        "definition": "Definition: travelling backwards. Description: travelling backwards",
+        "group": [
+            "direction"
+        ]
+    },
+    "en avant": {
+        "definition": "Definition: travelling forwards. Description: travelling forwards",
+        "group": [
+            "direction"
+        ]
+    },
+    "en croix": {
+        "definition": "Definition: in the shape of a cross (front, side, back or back, side, front). Description: in the shape of a cross (front, side, back or back, side, front)",
+        "group": [
+            "orientation"
+        ]
+    },
+    "en dedans": {
+        "definition": "Definition: inwards (towards the supporting leg). Description: inwards (towards the supporting leg)",
+        "group": [
+            "direction",
+            "partnering",
+            "turn_direction"
+        ]
+    },
+    "en dehors": {
+        "definition": "Definition: outwards (away from the supporting leg). Description: outwards (away from the supporting leg)",
+        "group": [
+            "direction",
+            "partnering",
+            "turn_direction"
+        ]
+    },
+    "en face": {
+        "definition": "Definition: facing the audience (opposite). Description: facing the audience (opposite)",
+        "group": [
+            "orientation"
+        ]
+    },
+    "en l’air": {
+        "definition": "Definition: in the air. Description: in the air",
+        "group": [
+            "position_in_space"
+        ]
+    },
+    "enchainment": {
+        "definition": "Definition: a combination of steps (a linked phrase of movement). Description: a combination of steps (a linked phrase of movement)",
+        "group": [
+            "linking",
+            "movement"
+        ]
+    },
+    "épaulemen": {
+        "definition": "Definition: use of the shoulders, neck and upper back (looking over the shoulder). Description: use of the shoulders, neck and upper back (looking over the shoulder)",
+        "group": [
+            "direction"
+        ]
+    },
+    "fondu": {
+        "definition": "Definition: to melt (a melting action). Description: to melt (a melting action)",
+        "group": [
+            "movement"
+        ]
+    },
+    "frappé": {
+        "definition": "Definition: to strike (like lighting a match on the floor). Description: to strike (like lighting a match on the floor)",
+        "group": [
+            "position_in_space"
+        ]
+    },
+    "glissade": {
+        "definition": "Definition: to glide (a sliding movement from 5th to 5th). Description: to glide (a sliding movement from 5th to 5th)",
+        "group": [
+            "linking",
+            "movement"
+        ]
+    },
+    "grand": {
+        "definition": "Definition: large. Description: large",
+        "group": []
+    },
+    "jeté": {
+        "definition": "Definition: to throw. Description: to throw",
+        "group": []
+    },
+    "ouvert": {
+        "definition": "Definition: open to the audience. Description: open to the audience",
+        "group": [
+            "orientation"
+        ]
+    },
+    "pas de basque": {
+        "definition": "Definition: a movement from 5th incorporating a rond de jambe a terre and closing to 5th. Description: a movement from 5th incorporating a rond de jambe a terre and closing to 5th",
+        "group": [
+            "position_in_space",
+            "movement"
+        ]
+    },
+    "pas de bourrée": {
+        "definition": "Definition: small/tight running steps (5th to 2nd/or 4th back to 5th). Description: small/tight running steps (5th to 2nd/or 4th back to 5th)",
+        "group": [
+            "movement"
+        ]
+    },
+    "pas de chat": {
+        "definition": "Definition: step of the cat a jump from 5th to 5th with an overlapping action with each leg bending and unfurling, one after the other. Description: step of the cat a jump from 5th to 5th with an overlapping action with each leg bending and unfurling, one after the other",
+        "group": [
+            "jump",
+            "movement"
+        ]
+    },
+    "passé": {
+        "definition": "Definition: to pass (retire passé: the working leg’s toes supported just under the supporting knee). Description: to pass (retire passé: the working leg’s toes supported just under the supporting knee)",
+        "group": [
+            "direction",
+            "partnering"
+        ]
+    },
+    "petit": {
+        "definition": "Definition: small. Description: small",
+        "group": []
+    },
+    "pirouette": {
+        "definition": "Definition: to turn. Description: to turn",
+        "group": [
+            "turn"
+        ]
+    },
+    "plié": {
+        "definition": "Definition: to bend. Description: to bend",
+        "group": []
+    },
+    "port de bras": {
+        "definition": "Definition: carriage of the arms (a controlled movement of the arms). Description: carriage of the arms (a controlled movement of the arms)",
+        "group": [
+            "movement_quality",
+            "movement"
+        ]
+    },
+    "posé": {
+        "definition": "Definition: to step (onto a straight leg). Description: to step (onto a straight leg)",
+        "group": [
+            "movement"
+        ]
+    },
+    "relevé": {
+        "definition": "Definition: to rise with a small rising action starting with a plie (bent knees). Description: to rise with a small rising action starting with a plie (bent knees)",
+        "group": [
+            "preparation",
+            "movement"
+        ]
+    },
+    "retiré": {
+        "definition": "Definition: to draw up (the supporting leg). Description: to draw up (the supporting leg)",
+        "group": [
+            "direction",
+            "partnering"
+        ]
+    },
+    "rond de jambe": {
+        "definition": "Definition: round of the leg (circle the leg like a protractor on the floor from 0 degrees to either 90 or 180). Description: round of the leg (circle the leg like a protractor on the floor from 0 degrees to either 90 or 180)",
+        "group": [
+            "position_in_space"
+        ]
+    },
+    "sauté": {
+        "definition": "Definition: to spring. Description: to spring",
+        "group": []
+    },
+    "sissonne": {
+        "definition": "Definition: a scissor step – a jump from two feet to two feet. Description: a scissor step – a jump from two feet to two feet",
+        "group": [
+            "jump",
+            "movement"
+        ]
+    },
+    "soubresaut": {
+        "definition": "Definition: a single jump (without changing the feet). Description: a single jump (without changing the feet)",
+        "group": [
+            "jump"
+        ]
+    },
+    "soutenu": {
+        "definition": "Definition: to sustain (a turning action revolving the feet, either traveling or on the spot). Description: to sustain (a turning action revolving the feet, either traveling or on the spot)",
+        "group": [
+            "turn",
+            "movement"
+        ]
+    },
+    "sur le cou-de-pied": {
+        "definition": "Definition: de-pied - on the neck of the foot. Description: de-pied - on the neck of the foot",
+        "group": []
+    },
+    "temps levé": {
+        "definition": "Definition: to hop (a jump taking off and landing on the same foot). Description: to hop (a jump taking off and landing on the same foot)",
+        "group": [
+            "jump"
+        ]
+    },
+    "tendu": {
+        "definition": "Definition: to stretch (an extending action of the leg, a terre with a return closing action). Description: to stretch (an extending action of the leg, a terre with a return closing action)",
+        "group": [
+            "turn",
+            "position_in_space",
+            "movement"
+        ]
+    },
+    "exclusive offers": {
+        "definition": "Definition: . Description: ",
+        "group": []
+    },
+    "air, en l'": {
+        "definition": "Definition: in the air. Description: in the air. indicates: (1) that a movement is to be made in the air; for example, rond de jambe en l’air; (2) that the working leg, after being opened to the second or fourth position à terre, is to be raised to a horizontal position with the toe on the level of the hip.",
+        "group": [
+            "position",
+            "position_in_space",
+            "movement",
+            "orientation"
+        ]
+    },
+    "arriére, en": {
+        "definition": "Definition: backward. Description: backward. used to indicate that a step is executed moving away from the audience. as, for example, in glissade en arriére.",
+        "group": [
+            "direction",
+            "linking",
+            "movement",
+            "orientation"
+        ]
+    },
+    "assemblé en tournant, grand": {
+        "definition": "Definition: big assemblé, turning. Description: big assemblé, turning. this assemblé is done in the same manner as grand assemblé. it is taken only dessus or derrire. it is traveled directly to the side, on a diagonal traveling upstage, in a circle, etc. it is usually preceded by a pas couru or a chassé. the battement at 90 degrees to the second position is taken facing upstage, then the dancer completes the turn en dedans and finishes the assemblé facing the audience.",
+        "group": [
+            "jump",
+            "turn",
+            "position",
+            "position_in_space",
+            "direction",
+            "linking",
+            "movement",
+            "orientation",
+            "turn_direction",
+            "modifier"
+        ]
+    },
+    "avant, en": {
+        "definition": "Definition: forward. Description: forward. a direction for the execution of a step. used to indicate that a given step is executed moving forward, toward the audience. as, for example, in sissonne fermée en vant.",
+        "group": [
+            "jump",
+            "direction",
+            "movement",
+            "orientation"
+        ]
+    },
+    "bras bas": {
+        "definition": "Definition: arms low or down. Description: arms low or down. this is the dancer’s “attention.” the arms form a circle with the palms facing each other and the back edge of the hands resting on the thighs. the arms should hang quite loosely but not allowing the elbows to touch the sides. this position corresponds to the fifth position en bas, cecchetti method.",
+        "group": [
+            "position",
+            "direction",
+            "orientation"
+        ]
+    },
+    "balancé": {
+        "definition": "Definition: rocking step. Description: rocking step. this step is very much like a pas de valse and is an alternation of balance, shifting the weight from one foot to the other. balancé may be done crossing the foot either front or back. fifth position r foot front. demi-plié, dégagé the r foot to the second position and jump on it lightly in demi-plié, crossing the l foot behind the r ankle and inclining the head and body to the right. step on the l demi-pointe behind the r foot, slightly lifting the r foot off the ground; then fall on the r foot again in demi-plié with the l foot raised sur le cou-de-pied derrire. the next balancé will be to the left side. balancé may also be done en avant or en arrire facing croisé or effacé and en tournant.",
+        "group": [
+            "jump",
+            "position",
+            "position_in_space",
+            "direction",
+            "preparation",
+            "partnering",
+            "movement",
+            "orientation",
+            "modifier"
+        ]
+    },
+    "ballon": {
+        "definition": "Definition: bounce. Description: bounce. ballon is the light, elastic quality in jumping in which the dancer bounds up from the floor, pauses a moment in the air and descends lightly and softly, only to rebound in the air like the smooth bouncing of a ball.",
+        "group": [
+            "jump",
+            "position_in_space",
+            "direction",
+            "movement_quality"
+        ]
+    },
+    "ballonné, pas": {
+        "definition": "Definition: ball-like or bouncing step. Description: ball-like or bouncing step. a step in which the dancer springs into the air extending one leg to the front, side or back and lands with the extended leg either sur le cou-de-pied or retiré. there are two kinds of ballonné: ballonné simple, which may be performed petit or grand; and ballonné compose, which is a compound step consisting of three movements. ballonné may be executed in all the directions of the body.",
+        "group": [
+            "position",
+            "position_in_space",
+            "movement",
+            "orientation",
+            "modifier"
+        ]
+    },
+    "ballotté": {
+        "definition": "Definition: tossed. Description: tossed. this step consists of coupé dessous and coupé dessus performed in a series with a rocking, swinging movement. the step may be performed with straight knees at 45 degrees or with développés at 90 degrees. the direction of the body is effacé with the body inclining backward or forward with each change of weight. in the russian school, ballotté is performed traveling forward on ballotté en avant and backward on ballotté en arrire to the place from which the first jump began. in the french school and the cecchetti method, ballotté is performed on one spot.",
+        "group": [
+            "jump",
+            "direction",
+            "movement",
+            "orientation"
+        ]
+    },
+    "battement dégagé": {
+        "definition": "Definition: disengaged battement. Description: disengaged battement. a term of the cecchetti method. the battement dégagé is similar to the battement tendu but is done at twice the speed and the working foot rises about four inches from the floor with a well-pointed toe, then slides back into the first or fifth position. battements dégagés strengthen the toes, develop the instep and improve the flexibility of the ankle joint. same as battement tendu jeté (russian school), battement glissé (french school).",
+        "group": [
+            "jump",
+            "position",
+            "position_in_space",
+            "linking",
+            "movement"
+        ]
+    },
+    "battement en cloche, grand": {
+        "definition": "Definition: large battement like a bell. Description: large battement like a bell. a term of the french school and the cecchetti method. grands battements en cloche are continuous grands battements executed from the fourth position front or back en l’air to the fourth position back or front en l’air, passing through the first position. same as grand battement jeté balancé, but the body remains upright as the leg swings.",
+        "group": [
+            "jump",
+            "position",
+            "position_in_space",
+            "direction",
+            "movement",
+            "orientation",
+            "modifier"
+        ]
+    },
+    "battement fondu développé": {
+        "definition": "Definition: battement fondu developed. Description: battement fondu developed. this is performed in the same manner as battemen fondu simple(q.v). as the supporting leg straightens, the working leg does développé at either 45 or 90 degrees. if the développé is at 45 degrees, the working leg opens from sur le cou-de-pied. if the développé is at 90 degrees, the working leg is brought from sur le cou-de-pied to retiré, that opens in the desired direction as the supporing knee straightens. the leg moves evenly until reaching the angle of 45 or 90 degree and is sustained momentarily in the extended position before slowly returning to sur cou-de-pied as the suppoting leg executes a demi-plié.",
+        "group": [
+            "turn",
+            "direction",
+            "preparation",
+            "movement_quality",
+            "partnering",
+            "movement",
+            "orientation",
+            "modifier"
+        ]
+    },
+    "battement frappé": {
+        "definition": "Definition: struck battement. Description: struck battement. an exercise in which the dancer forcefully extends the working leg from a cou-de-pied position to the front, side or back.this exercise strengthens the toes and insteps and develops the power of elevation. it is the basis of the allegro step, the jeté.",
+        "group": [
+            "jump",
+            "movement",
+            "orientation"
+        ]
+    },
+    "battement sur le cou-de-pied, petit": {
+        "definition": "Definition: small battement on the ankle. Description: small battement on the ankle. this is an exercise at the bar in which the working foot is held sur le cou-de-pied and the lower part of the leg moves out and in, changing the foot from sur le cou-de-pied devant to sur le cou-de-pied derrière and vice versa. petits battements are executed with the supporting foot à terre, sur la demi-pointe or sur la pointe.",
+        "group": [
+            "position_in_space",
+            "direction",
+            "partnering",
+            "movement",
+            "modifier"
+        ]
+    },
+    "battement tendu": {
+        "definition": "Definition: battement stretched. Description: battement stretched. a battement tendu is the commencing portion and ending portion of a grand battement and is an exercise to force the insteps well outward. the working foot slides from the first or fifth position to the second or fourth position without lifting the toe from the ground. both knees must be kept straight. when the foot reaches the position pointe tendue, it then returns to the first or fifth position. battements tendus may also be done with a demi-plié in the first or fifth position. they should be practiced en croix.",
+        "group": [
+            "turn",
+            "position",
+            "position_in_space",
+            "linking",
+            "preparation",
+            "partnering",
+            "movement",
+            "turn_direction",
+            "modifier"
+        ]
+    },
+    "battement, grand": {
+        "definition": "Definition: large battement. Description: large battement. an exercise in which the working leg is raised from the hip into the air and brought down again, the accent being on the downward movement, both knees straight. this must be done with apparent ease, the rest of the body remaining quiet. the function of grands battements is to loosen the hip joints and turn out the legs from the hips. grands battements can be taken devant, derrière and à la seconde.",
+        "group": [
+            "turn",
+            "position_in_space",
+            "direction",
+            "movement",
+            "modifier"
+        ]
+    },
+    "bras, positions des": {
+        "definition": "Definition: positions of the arms. Description: positions of the arms. although the positions of the feet are standard in all methods, the positions of the arms are not, each method having its own set of arm positions. the cecchetti method has five standard positions with a derivative of the fourth position and two derivatives of the fifth position. the french school has a preparatory position and five standard positions. these positions are used in some russian schools. the russian school (vaganova) has a preparatory position and three standard positions of the arms.",
+        "group": [
+            "position",
+            "preparation"
+        ]
+    },
+    "brisé": {
+        "definition": "Definition: broken, breaking. Description: broken, breaking. a small beating step in which the movement is broken. brisés are commenced on one or two feet and end on one or two feet. they are done dessus, dessous, en avant and en arrire. fundamentally a brisé is an assemblé beaten and traveled. the working leg brushes from the fifth position to the second position so that the point of the foot is a few inches off the ground, and beats in front of or behind the other leg, which has come to meet it; then both feet return to the ground simultaneously in demi-plié in the fifth position.",
+        "group": [
+            "jump",
+            "turn",
+            "position",
+            "position_in_space",
+            "direction",
+            "preparation",
+            "movement",
+            "orientation",
+            "modifier"
+        ]
+    },
+    "brisé volé": {
+        "definition": "Definition: flying brisé. Description: flying brisé. in this brisé the dancer finishes on one foot after the beat, the other leg crossed either front or back. the foundation of this step is a fouetté movement with a jeté battu. in the russian and french schools the raised leg finishes sur le cou-de-pied devant or derrière and the brisé volé is done like a jeté battu. in the cecchetti method, the working foot passes through the first position to the fourth position, the calves are beaten together and on alighting the free leg is extended forward or back with a straight knee.",
+        "group": [
+            "jump",
+            "position",
+            "direction",
+            "movement",
+            "orientation"
+        ]
+    },
+    "chassé": {
+        "definition": "Definition: chased. Description: chased. a step in which one foot literally chases the other foot out of its position; done in a series.",
+        "group": [
+            "movement"
+        ]
+    },
+    "cloche, en": {
+        "definition": "Definition: like a bell. Description: like a bell. refers to grands battements executed continuously devant and derrire through the first position. see battement en cloche, grand.",
+        "group": [
+            "position",
+            "movement",
+            "modifier"
+        ]
+    },
+    "côté, de": {
+        "definition": "Definition: sideways. Description: sideways. used to indicate that a step is to be made to the side, either to the right or to the left.",
+        "group": [
+            "direction",
+            "movement"
+        ]
+    },
+    "cou-de-pied, sur le": {
+        "definition": "Definition: on the cou-de-pied. Description: on the cou-de-pied. the working foot is placed on the part of the leg between the base of the calf and the beginning of the ankle.",
+        "group": []
+    },
+    "coupé jeté en tournant": {
+        "definition": "Definition: a compound step consisting of a coupé dessous making a three-quarter turn and a grand jeté en avant to complete the turn. Description: a compound step consisting of a coupé dessous making a three-quarter turn and a grand jeté en avant to complete the turn. the step is usually done in a series either en manège or en diagonale. see tour de reins.",
+        "group": [
+            "jump",
+            "turn",
+            "position_in_space",
+            "direction",
+            "movement",
+            "modifier"
+        ]
+    },
+    "couru": {
+        "definition": "Definition: running. Description: running. as, for example, in pas de bourrée couru.",
+        "group": []
+    },
+    "croisé, croisée": {
+        "definition": "Definition: crossed. Description: crossed. one of the directions of épaulement. the crossing of the legs with the body placed at an oblique angle to the audience. the disengaged leg may be crossed in the front or in the back.",
+        "group": [
+            "orientation"
+        ]
+    },
+    "croix, en": {
+        "definition": "Definition: in the shape of a cross. Description: in the shape of a cross. indicates that an exercise is to be executed to the fourth position front, to the second position and to the fourth position back, or vice versa. as, for example, in battements tendus en croix. (see battement tendu)",
+        "group": [
+            "position",
+            "movement",
+            "orientation"
+        ]
+    },
+    "cabriole": {
+        "definition": "Definition: caper. Description: caper. an allegro step in which the extended legs are beaten in the air. cabrioles are divided into two categories: petite, which are executed at 45 degrees, and grande, which are executed at 90 degrees. the working leg is thrust into the air, the underneath leg follows and beats against the first leg, sending it higher. the landing is then made on the underneath leg. cabriole may be done devant, derrière and à la seconde in any given position of the body such as croisé, effacé, écarté, etc.",
+        "group": [
+            "position",
+            "position_in_space",
+            "movement",
+            "orientation",
+            "modifier"
+        ]
+    },
+    "cabriole, double": {
+        "definition": "Definition: double cabriole. Description: double cabriole. this is a cabriole in which one leg strikes the other in the air two or more times before landing.",
+        "group": [
+            "position_in_space"
+        ]
+    },
+    "chaînés": {
+        "definition": "Definition: chains, links. Description: chains, links. this is an abbreviation of the term “tours chaînés déboulés”: a series of rapid turns on the points or demi-pointes done in a straight line or in a circle. see déboulés; tour, petit.",
+        "group": [
+            "turn",
+            "linking",
+            "modifier"
+        ]
+    },
+    "changement de pieds": {
+        "definition": "Definition: change of feet. Description: change of feet. the term is usually abbreviated to changement. changements are springing steps in the fifth position, the dancer changing feet in the air and alighting in the fifth position with the opposite foot in the front. they are done petit and grand.",
+        "group": [
+            "jump",
+            "position",
+            "position_in_space",
+            "movement",
+            "orientation",
+            "modifier"
+        ]
+    },
+    "dedans, en": {
+        "definition": "Definition: inward. Description: inward. in steps and exercises the term en dedans indicates that the leg, in a position à terre or en l’air, moves in a circular direction, counterclockwise from back to front. as, for example, in rond de jambe à terre en dedans. in pirouettes the term indicates that a pirouette is made inward toward the supporting leg.",
+        "group": [
+            "turn",
+            "position_in_space",
+            "direction",
+            "partnering",
+            "movement",
+            "orientation",
+            "turn_direction"
+        ]
+    },
+    "dehors, en": {
+        "definition": "Definition: outward. Description: outward. in steps and exercises the term en dehors indicates that the leg, in a position à terre or en l’air, moves in a circular direction, clockwise. as, for example, in rond de jambe à terre en dehors. in pirouettes the term indicates that a pirouette is made outward toward the working leg.",
+        "group": [
+            "turn",
+            "position_in_space",
+            "movement",
+            "turn_direction"
+        ]
+    },
+    "demi-plié": {
+        "definition": "Definition: half-bend of the knees. Description: half-bend of the knees. all steps of elevation begin and end with a demi-plié. see plié.",
+        "group": [
+            "preparation",
+            "movement",
+            "modifier"
+        ]
+    },
+    "demi-pointes, sur les": {
+        "definition": "Definition: on the half-points. Description: on the half-points. indicates that the dancer is to stand high on the balls of the feet and under part of the toes. also used in the singular, “sur la demi-pointe.”",
+        "group": [
+            "modifier"
+        ]
+    },
+    "derrière": {
+        "definition": "Definition: behind, back. Description: behind, back. this term may refer to a movement, step or placing of a limb in back of the body. in reference to a particular step (for example, glissade derriére), the addition of derrière implies that the working foot is closed at the back.",
+        "group": [
+            "linking",
+            "preparation",
+            "movement"
+        ]
+    },
+    "dessous": {
+        "definition": "Definition: under. Description: under. indicates that the working foot passes behind the supporting foot. as, for example, in assemblé dessous.",
+        "group": [
+            "jump",
+            "direction",
+            "partnering"
+        ]
+    },
+    "dessus": {
+        "definition": "Definition: over. Description: over. indicates that the working foot passes in front of the supporting foot. as, for example, in assemblé dessus.",
+        "group": [
+            "jump",
+            "direction",
+            "partnering",
+            "orientation"
+        ]
+    },
+    "développé, temps": {
+        "definition": "Definition: time developed, developing movement. Description: time developed, developing movement. through common usage the term has become abridged to développé. a développé is a movement in which the working leg is drawn up to the knee of the supporting leg and slowly extended to an open position en l’air and held there with perfect control. the hips are kept level and square to the direction in which the dancer is facing. développés are performed à la quatrième devant, à la seconde and à la quatrième derrière and may be executed in all directions of the body. they are done with the supporting foot flat on the ground , on the body. they are done with the supporting foot flat on the ground, on the demi-pointe, full point or en fondu. in the cecchetti method, the working foot is brought up to the retiré position with the toe pointed at the side of the knee (retiré de côté) before extending the leg in the required direction. in the russian and french schools, the pointed toe is brought to retiré devant before extending the leg forward or to retiré derrière before extending the leg backward. when performing a développé to second position, the front foot is brought to retiré devant and then extended, or the back foot is brought to retiré derrière and then extended.",
+        "group": [
+            "position",
+            "position_in_space",
+            "direction",
+            "movement_quality",
+            "partnering",
+            "movement",
+            "orientation",
+            "modifier"
+        ]
+    },
+    "diagonale, en": {
+        "definition": "Definition: in a diagonal. Description: in a diagonal. indicates that a step is to be done traveling in a diagonal direction.",
+        "group": [
+            "position_in_space",
+            "movement"
+        ]
+    },
+    "effacé, effacée": {
+        "definition": "Definition: shaded. Description: shaded. one of the directions of épaulement in which the dancer stands at an oblique angle to the audience so that a part of the body is taken back and almost hidden from view. this direction is termed “ouvert” in the french method. effacé is also used to qualify a pose in which the legs are open (not crossed). this pose may be taken devant or derrière, either à terre or en l’air.",
+        "group": [
+            "position",
+            "position_in_space",
+            "orientation"
+        ]
+    },
+    "entrechat": {
+        "definition": "Definition: interweaving or braiding. Description: interweaving or braiding. a step of beating in which the dancer jumps into the air and rapidly crosses the legs before and behind each other. entrechats are counted from two to ten according to the number of crossings required and counting each crossing as two movements, one by each leg; that is, in an entrechat quatre each leg makes two distinct movements. entrechats are divided into two general classes: the even-numbered entrechats, or those which land on two feet– deux, quatre, six, huit and dix– and the odd-numbered entrechats, or those which land on one foot– trois, cinq, sept and neuf. in all entrechats both legs beat equally. even-numbered entrechats are done en face or en tournant, while odd-numbered entrechats are done devant, derrière, en tournant, the côté or de volée. in the cecchetti method, entrechats are done with the knees bent and the feet drawn up so that one foot beats against the other from the base of the calf downward.",
+        "group": [
+            "jump",
+            "position_in_space",
+            "direction",
+            "movement",
+            "orientation"
+        ]
+    },
+    "entrechat six": {
+        "definition": "Definition: six crossings. Description: six crossings. demi-plié in the fifth position r foot front. with a strong jump open the legs, beat the r leg behind the l, open the legs, beat the r leg in front of the l, open the legs and finish in demi-plié in the fifth position, r foot back.",
+        "group": [
+            "jump",
+            "position",
+            "preparation",
+            "orientation",
+            "modifier"
+        ]
+    },
+    "épaulement": {
+        "definition": "Definition: shouldering. Description: shouldering. the placing of the shoulders. a term used to indicate a movement of the torso from the waist upward, bringing one shoulder forward and the other back with the head turned or inclined over the forward shoulder. the two fundamental positions of épaulement are croisé and effacé. when épaulement is used the position of the head depends upon the position of the  shoulders and the shoulder position depends upon the position of the legs.  épaulement gives the finishing artistic touch to every movement and is a characteristic feature of the  modern classical style compared to the old french style. which has little épaulement.",
+        "group": [
+            "turn",
+            "direction",
+            "movement",
+            "orientation"
+        ]
+    },
+    "écarté": {
+        "definition": "Definition: separated, thrown wide apart. Description: separated, thrown wide apart. écarté is one of the eight directions of the body, cecchetti method. in this position the dancer faces either one of the two front corners of the room. the leg nearer the audience is pointed in the second position à terre or raised to the second position en l’air. the torso is held perpendicular. the arms are held en attitude with the raised arm being on the same side as the extended leg. the head is raised slightly and turned toward the raised arm so that the eyes look into the palm of the hand.",
+        "group": [
+            "turn",
+            "position",
+            "position_in_space",
+            "orientation"
+        ]
+    },
+    "échappé": {
+        "definition": "Definition: escaping or slipping movement. Description: escaping or slipping movement. an échappé is a level opening of both feet from a closed to an open position. there are two kinds of échappés: échappé sauté, which is done with a spring from the fifth position and finishes in a demi-plié in the open position, and échappé sur les pointes, or demi-pointes, which is done with a relevé and has straight knees when in the open position. in each case échappés are done to the second or fourth position, both feet traveling an equal distance from the original center of gravity.",
+        "group": [
+            "jump",
+            "position",
+            "preparation",
+            "movement",
+            "orientation",
+            "modifier"
+        ]
+    },
+    "échappé sur les pointes": {
+        "definition": "Definition: échappé on the points or toes. Description: échappé on the points or toes. fifth position r foot front. demi-plié and, with a little spring, open the feet to the second or fourth position sur les pointes. the feet should glide rapidly to the open position and both feet must move evenly. on reaching the open position both knees must be held taut. with a little spring return to the fifth position in demi-plié. if the échappé is done in the second position the r foot may be closed either front or back. in échappé to the fourth position facing en face, croisé or effacé, the movement is done from the fifth position to the fourth position without change. échappés may also be done en croix.",
+        "group": [
+            "turn",
+            "position",
+            "linking",
+            "preparation",
+            "movement",
+            "orientation",
+            "modifier"
+        ]
+    },
+    "face, en": {
+        "definition": "Definition: opposite (the audience); facing the audience. Description: opposite (the audience); facing the audience.",
+        "group": [
+            "orientation"
+        ]
+    },
+    "fondu, fondue": {
+        "definition": "Definition: sinking down. Description: sinking down. a term used to describe a lowering of the body made by bending the knee of the supporting leg. saint-léon wrote, “fondu is on one leg what a plié is on two.” in some instances the term fondu is also used to describe the ending of a step when the working leg is placed on the ground with a soft and gradual movement. an example of this is jeté fondu.",
+        "group": [
+            "jump",
+            "position_in_space",
+            "direction",
+            "preparation",
+            "movement_quality",
+            "partnering",
+            "movement"
+        ]
+    },
+    "fouetté": {
+        "definition": "Definition: whipped. Description: whipped. a term applied to a whipping movement. the movement may be a short whipped movement of the raised foot as it passes rapidly in front of or behind the supporting foot or the sharp whipping around of the body from one direction to another. there is a great variety of fouettés: petit fouetté, which may be devant, à la seconde or derrire and executed à terre, sur la demi-pointe or sauté; and grand fouetté, which may be sauté, relevé and en tournant.",
+        "group": [
+            "jump",
+            "position_in_space",
+            "direction",
+            "preparation",
+            "partnering",
+            "movement",
+            "orientation",
+            "modifier"
+        ]
+    },
+    "fouetté en tournant (russian school)": {
+        "definition": "Definition: large fouetté, turning. Description: large fouetté, turning. this fouetté may be done on demi-pointe, on point or with a jump. it is usually done en dedans and may be finished in attitude croisée, attitude effacée or any of the arabesques.",
+        "group": [
+            "jump",
+            "turn",
+            "position",
+            "orientation",
+            "turn_direction",
+            "modifier"
+        ]
+    },
+    "fouetté rond de jambe en tournant": {
+        "definition": "Definition: whipped circle of the leg turning. Description: whipped circle of the leg turning. this is the popular turn in which the dancer executes a series of turns on the supporting leg while being propelled by a whipping movement of the working leg. the whipping leg should be at hip level, with the foot closing in to the knee of the supporting leg. fouettés are usually done in a series. they may be executed en dehors or en dedans.",
+        "group": [
+            "turn",
+            "direction",
+            "partnering",
+            "movement",
+            "turn_direction"
+        ]
+    },
+    "jeté battu": {
+        "definition": "Definition: jeté beaten. Description: jeté beaten. both jeté dessus and jeté dessous may be beaten.",
+        "group": [
+            "jump"
+        ]
+    },
+    "jeté en avant, grand (jeté, grand in attitude)": {
+        "definition": "Definition: large jeté forward. Description: large jeté forward. a big leap forward preceded by a preliminary movement such as a pas couru or a glissade, which gives the necessary push-off. the jump is done on the foot which is thrown forward as in grand battement at 90 degrees, the height of the jump depending on the strength of the thrust and the length of the jump depending on the strong push-off of the other leg which is thrust up and back. the dancer tries to remain in the air in a definitely expressed attitude or arabesque and descends to the ground in the same pose. it is important to start the jump with a springy plié and finish it with a soft and controlled plié.",
+        "group": [
+            "jump",
+            "position",
+            "position_in_space",
+            "direction",
+            "linking",
+            "preparation",
+            "movement_quality",
+            "movement",
+            "modifier"
+        ]
+    },
+    "jeté entrelacé": {
+        "definition": "Definition: jeté interlaced. Description: jeté interlaced. a term of the russian school. this jeté is done in all directions and in a circle. it is usually preceded by a chassé or a pas couru to give impetus to the jump. stand on the r leg facing corner 2 in the second arabesque à terre. on the upbeat, demi-plié and raise the l leg to 45 degrees, inclining the body slightly forward; step on the l foot in the demi-plié toward corner 6, opening the arms to the second position; throw the r leg forward to 90 degrees (passing through the first position) toward corner 6 and push off the floor with the l leg. at the same time, lower the arms, then quickly raise them through the first position to the third position to help provide force for the jump. during the jump the body turns in the air to the left and the l leg is thrown out (the legs almost come together and appear to interlace), passes the r in the air and finishes in the back at 90 degrees. the landing is made on the r leg in demi-plié in the first arabesque facing corner 2, on the spot from which the jump began. in the french school this is called “grand jeté dessus en tournant”; in the cecchetti method, “grand jeté en tournant en arrière”.",
+        "group": [
+            "jump",
+            "turn",
+            "position",
+            "position_in_space",
+            "direction",
+            "linking",
+            "preparation",
+            "movement_quality",
+            "movement",
+            "orientation",
+            "modifier"
+        ]
+    },
+    "jeté, grand": {
+        "definition": "Definition: large jeté. Description: large jeté. in this step the legs are thrown to 90 degrees with a corresponding high jump. it is done forward to attitude croisée or effacée, and to all the arabesques. it may also be done backward with the leg raised either croisé or effacé devant. grand jeté is always preceded by a preliminary movement such as a glissade, pas couru or coupe.",
+        "group": [
+            "jump",
+            "position",
+            "direction",
+            "linking",
+            "movement",
+            "orientation",
+            "modifier"
+        ]
+    },
+    "jeté, petit": {
+        "definition": "Definition: small jeté. Description: small jeté. from a demi-plié in the fifth position the working foot glides along the floor until it reaches a position à la demi-hauteur. the supporting foot springs from the floor and the landing is made in fondu on the working leg with the other foot extended in the air or sur le cou-de-pied. petit jeté is done dessus, dessous, en avant, en arrière and en tournant.",
+        "group": [
+            "jump",
+            "position",
+            "position_in_space",
+            "direction",
+            "linking",
+            "preparation",
+            "partnering",
+            "movement",
+            "modifier"
+        ]
+    },
+    "manèges": {
+        "definition": "Definition: circular. Description: circular. a term applied to steps or enchaînements executed in a circle.",
+        "group": [
+            "preparation",
+            "movement"
+        ]
+    },
+    "mazurka (mazurek)": {
+        "definition": "Definition: a polish folk dance in 3/4 time which has been introduced into a number of ballets as a character dance. Description: a polish folk dance in 3/4 time which has been introduced into a number of ballets as a character dance.",
+        "group": []
+    },
+    "mime": {
+        "definition": "Definition: the art of using the face and body to express emotion and dramatic action. Description: the art of using the face and body to express emotion and dramatic action.",
+        "group": [
+            "movement"
+        ]
+    },
+    "ouvert, ouverte": {
+        "definition": "Definition: open, opened. Description: open, opened. this may refer to positions (the second and fourth positions of the feet are positions ouvertes), limbs, directions, or certain exercises or steps. in the french school the term is used to indicate a position or direction of the body similar to effacé, that is, à la quatriéme devant ouvert or effacé devant en l’air",
+        "group": [
+            "position",
+            "position_in_space",
+            "movement",
+            "orientation"
+        ]
+    },
+    "pas de bourrée couru": {
+        "definition": "Definition: pas de bourrée, running. Description: pas de bourrée, running. a term of the french school. this is a progression on the points or demi-pointes by a series of small, even steps with the feet close together. it may be done in all directions or in a circle. same as pas de bourrée suivi.",
+        "group": [
+            "movement",
+            "modifier"
+        ]
+    },
+    "pas de deux": {
+        "definition": "Definition: dance for two. Description: dance for two.",
+        "group": []
+    },
+    "pas marché": {
+        "definition": "Definition: marching step. Description: marching step. this is the dignified, classical walk of the ballerina and the premier danseur.",
+        "group": [
+            "linking",
+            "movement"
+        ]
+    },
+    "penché, penchée": {
+        "definition": "Definition: leaning, inclining. Description: leaning, inclining. as, for example, in arabesque penchée.",
+        "group": [
+            "position"
+        ]
+    },
+    "pieds, cinq positions des (five postions of the feet)": {
+        "definition": "Definition: five positions of the feet. Description: five positions of the feet. there are five basic positions of the feet in classical ballet, and every step or movement is begun and ended in one or another of these positions, which were established by pierre beauchamp, maître de ballet of the académie royale de musique et de danse from 1671 to 1687.\nfirst position (première position):\nin this position the feet form one line, heels touching one another.\nsecond position (seconde position):\nthe feet are on the same line but with a distance of about one foot between the heels.\nthird position (troisième position):\nin the third position one foot is in front of the other, heels touching the middle of the other foot.\nfourth position (quatrième position):\nin the fourth position the placement of the feet is similar to that in the third position, the feet being parallel and separated by the length of one foot. this is the classical fourth position but it may also be done with the feet in the first position, only separated by the space of one foot. the former is known as quatrième position croisée (crossed fourth position), while the latter is called quatrième position ouverte (open fourth position). today quatrième position croisée is done with the feet placed as in the fifth position, parallel and separated by the length of one foot, instead of the third position.\nfifth position (cinquième position):\nin the fifth position, cecchetti method, the feet are crossed so that the first joint of the big toe shows beyond either heel. in the french and russian schools the feet are completely crossed so that the heel of the front foot touches the toe of the back foot and vice versa.",
+        "group": [
+            "position",
+            "movement",
+            "orientation"
+        ]
+    },
+    "piqué": {
+        "definition": "Definition: pricked, pricking. Description: pricked, pricking. executed by stepping directly on the point or demi-pointe of the working foot in any desired direction or position with the other foot raised in the air. as, for example, in piqué en arabesque, piqué développé and so on.",
+        "group": [
+            "position",
+            "position_in_space",
+            "movement",
+            "modifier"
+        ]
+    },
+    "pirouette à la second, grande": {
+        "definition": "Definition: large pirouette in the second position. Description: large pirouette in the second position. this pirouette is usually performed by male dancers. it is a series of turns on one foot with the free leg raised to the second position en l’air at 90 degrees. demi-plié in the second position (r arm curved in front of the body, l arm in second); spring onto the l demi-pointe, throwing the r leg to the second position and touring en dehors. at the completion of the first turn, the supporting heel is lowered in demi-plié, then immediately pushes from the floor to demi-pointe, and the turn is repeated. after a series of 8 or 16 turns, grande pirouette is usually concluded with multiple pirouettes sur le cou-de-pied. the force for the first turn is taken by the r arm, which opens to the second position. the arms remain in the second position during the series of turns, then close in the first position for the concluding pirouettes. the head turns and the eyes “spot”, providing additional force for the turns.",
+        "group": [
+            "turn",
+            "position",
+            "position_in_space",
+            "direction",
+            "preparation",
+            "partnering",
+            "orientation",
+            "turn_direction",
+            "modifier"
+        ]
+    },
+    "pirouette piquée": {
+        "definition": "Definition: pricked pirouette. Description: pricked pirouette. a term of the french school. same as piqué tour en dedans.\n(this is a pirouette in which the dancer steps directly onto the point or demi-pointe with the raised leg sur le cou-de-pied devant or derrire, in attitude, arabesque or any given position. this turn is executed either en dedans or en dehors)",
+        "group": [
+            "turn",
+            "position",
+            "movement",
+            "turn_direction",
+            "modifier"
+        ]
+    },
+    "pointes, sur les": {
+        "definition": "Definition: on the points. Description: on the points. the raising of the body on the tips of the toes. also used in the singular, “sur la pointe.” first introduced in the late 1820s or early 1830s at the time of taglioni. there are three ways of reaching the points, by piqué, relevé or sauté.",
+        "group": [
+            "jump",
+            "preparation"
+        ]
+    },
+    "polonaise": {
+        "definition": "Definition: a processional dance in 3/4 time with which the court ballets of the seventeenth century were opened. Description: a processional dance in 3/4 time with which the court ballets of the seventeenth century were opened. it may be seen today in such ballets as the sleeping beauty and swan lake. the polonaise is a march in which two steps are taken forward on the demi-pointes and then the third step is taken flat with the supporting knee bent in fondu and the other leg raised in front.",
+        "group": [
+            "direction",
+            "partnering",
+            "movement",
+            "orientation",
+            "modifier"
+        ]
+    },
+    "porté, portée": {
+        "definition": "Definition: carried. Description: carried. refers either to a step which is traveled in the air from one spot to another (such as assemblé dessus porté) or to the carrying of a danseuse by a danseur.",
+        "group": [
+            "jump",
+            "position_in_space",
+            "movement"
+        ]
+    },
+    "promenade, tour de": {
+        "definition": "Definition: turn in a walk. Description: turn in a walk. a term of the french school used to indicate that the dancer turns slowly in place on one foot by a series of slight movements of the heel to the required side while maintaining a definite pose such as an arabesque or attitude. the turn may be performed either en dedans or en dehors. in a pas de deux, the ballerina on point holds her pose and is slowly turned by her partner who walks around her holding her hand. see tour lent.",
+        "group": [
+            "turn",
+            "position",
+            "linking",
+            "movement_quality",
+            "partnering",
+            "movement",
+            "turn_direction"
+        ]
+    },
+    "rond de jambe à terre": {
+        "definition": "Definition: rond de jambe on the ground. Description: rond de jambe on the ground. an exercise at the barre or in the centre in which one leg is made to describe a series of circular movements on the ground. both legs must be kept perfectly straight and all movement must come from the hip, along with the arching and relaxing of the instep. the toe of the working foot does not rise off the ground and does not pass beyond the fourth position front (fourth position ouvert) or the fourth position back. this is an exercise to turn the legs out from the hips, to loosen the hips and to keep the toe well back and heel forward. there are two kinds of ronds de jambe à terre: those done en dedans (inward) and those done en dehors (outward).\nthe exercise at the barre is usually preceded by a preparation from the first or fifth position which is done on two introductory chords. fifth position r foot front (l hand on bar, r arm in second position). chord 1: demi-plié (lowering the r arm to the first position) and slide the r foot forward to the fourth position, pointe tendue (raising the r arm to the first position and inclining the head toward the bar). chord 2: slide the r toe along the floor, describing an arc and finishing in the second position as the l knee straightens (the r arm opens to the second position and the head turns to the right). on the “upbeat” the r foot is drawn in an arc to the fourth position back (the head turns forward) and the dancer begins a series of ronds de jambe à terre en dehors. for ronds de jambe à terre en dedans, reverse the movements.",
+        "group": [
+            "turn",
+            "position",
+            "position_in_space",
+            "direction",
+            "linking",
+            "preparation",
+            "movement",
+            "orientation",
+            "turn_direction",
+            "modifier"
+        ]
+    },
+    "rond de jambe en l'air": {
+        "definition": "Definition: ronds de jambe en l’air are done at the bar and in centre practice and may be single, or double, en dehors or en dedans. Description: ronds de jambe en l’air are done at the bar and in centre practice and may be single, or double, en dehors or en dedans. the toe of the working foot describes an oval, the extreme ends of which are the second position en l’air and the supporting leg. the thigh must be kept motionless and the hips well turned out, the whole movement being made by the leg below the knee. the thigh should also be held horizontal so that the pointed toe of the working foot passes at (approximately) the height of the supporting knee. ronds de jambe en l’air may also be done with the leg extended to the second position en l’air (demi-position) and closed to the calf of the supporting leg. the accent of the movement comes when the foot is in the second position en l’air. the movement is done en dehors and en dedans.",
+        "group": [
+            "turn",
+            "position",
+            "position_in_space",
+            "direction",
+            "partnering",
+            "movement",
+            "turn_direction",
+            "modifier"
+        ]
+    },
+    "royale": {
+        "definition": "Definition: royal. Description: royal. a changement in which the calves are beaten together before the feet change position. also termed “changement battu.” fifth position r foot front. demi-plié in preparation for a small spring into the air, opening both legs slightly. quickly close the legs and beat the calves of the legs together, open slightly to the side, and come to the ground in demi-plié in the fifth position r foot back.",
+        "group": [
+            "jump",
+            "position",
+            "position_in_space",
+            "direction",
+            "preparation",
+            "movement_quality",
+            "movement",
+            "orientation",
+            "modifier"
+        ]
+    },
+    "sissonne fermée": {
+        "definition": "Definition: closed sissonne. Description: closed sissonne. a step of low elevation performed to a quick tempo. this sissonne finishes on two feet with the working foot gliding along the floor into the demi-plié in the fitth position. it may be performed en avant, en arrire and de côté in all directions, such as croisé, effacé, écarté, etc. the french school terms this step “faux entrechat cinq ramassé”.",
+        "group": [
+            "jump",
+            "position",
+            "position_in_space",
+            "direction",
+            "preparation",
+            "movement_quality",
+            "movement",
+            "orientation",
+            "modifier"
+        ]
+    },
+    "sissonne ouverte, grand": {
+        "definition": "Definition: big open sissonne. Description: big open sissonne. this sissonne is usually performed with high elevation and is done from a demi-plié on both feet and finished on one foot with the other leg raised in the desired pose, such as attitude, arabesque, à la seconde, etc. it is performed en avant, en arrière, de côté, en tournant and is done with a développé or a grand battement at 90 degrees.",
+        "group": [
+            "jump",
+            "position",
+            "position_in_space",
+            "direction",
+            "preparation",
+            "movement",
+            "orientation",
+            "modifier"
+        ]
+    },
+    "saut de basque (french and russian schools)": {
+        "definition": "Definition: basque jump. Description: basque jump. a traveling step in which the dancer turns in the air with one foot drawn up to the knee of the other leg. fifth position r foot front. demi-plié with r foot retiré devant; step on the r foot in demi-plié to the second position, turning en dedans one half-turn and thrusting the l leg to the second position en l’air; push off the floor with the r foot and complete the turn, traveling to the side of the extended leg and landing on the l foot in fondu with the r leg bent in retiré devant. both legs should be fully turned out during the jump. saut de basque may also be performed with a double turn in the air. see jeté en tournant en avant, grand (cecchetti method).",
+        "group": [
+            "jump",
+            "turn",
+            "position",
+            "position_in_space",
+            "direction",
+            "preparation",
+            "movement",
+            "orientation",
+            "turn_direction",
+            "modifier"
+        ]
+    },
+    "sauté, sautée": {
+        "definition": "Definition: jumped, jumping. Description: jumped, jumping. when this term is added to the name of a step, the movement is performed while jumping. as, for example, échappé sauté. note: in all jumping movements the tips of the toes should be the first to reach the ground after the jump, then the sole of the foot followed by the heel. in rising from the ground the foot moves in the reverse order.",
+        "group": [
+            "jump",
+            "position_in_space",
+            "movement"
+        ]
+    },
+    "tour en l'air": {
+        "definition": "Definition: turn in the air. Description: turn in the air. this is essentially a male dancer’s step although contemporary choreographers use this tour for girls. lt is a turn in the air in which the dancer rises straight into the air from a demi-plié, makes a complete turn and lands in the fifth position with the feet reversed. the turn may be single, double or triple according to the ability of the dancer. fifth position r foot front. demi-plié and push off the floor into the air, turning en dehors (to the right). land in demi-plié in the fifth position, r foot back. the arms assist and the head must spot as in pirouettes. tour en l’air may also be finished in various poses such as attitude, arabesque, grande seconde or on one knee. it may also be done in a series.",
+        "group": [
+            "turn",
+            "position",
+            "position_in_space",
+            "preparation",
+            "movement",
+            "orientation",
+            "turn_direction",
+            "modifier"
+        ]
+    },
+    "tournant, en": {
+        "definition": "Definition: turning. Description: turning. indicates that the body is to turn while executing a given step. as, for example, in assemblé en tournant.",
+        "group": [
+            "jump",
+            "turn",
+            "movement"
+        ]
+    }
+}
